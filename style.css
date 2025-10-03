@@ -1,0 +1,25 @@
+html{
+    font-family: 'Font Awesome 5 Free', 'Noto Sans JP', sans-serif;
+}
+
+a[href^="http"]:after,
+a[href^="//"]:after {
+  margin: 0 0 0 3px;
+  font-family: "Font Awesome 5 Free";
+  content: '\f35d';
+  font-weight: 900;
+}
+a[href^="https://ogatomo-systems.work"]:after {
+  margin: inherit;
+  font-family: inherit;
+  content: '';
+  font-weight: inherit;
+}
+.footer {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    /* 必要に応じてz-indexプロパティを指定します。 */
+    /* z-index: 99999; */
+    }
